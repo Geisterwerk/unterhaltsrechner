@@ -274,3 +274,7 @@ Startseite, erweiterte Eingaben und den Dialog sowie Beschriftungen und Tastatur
 | Tarifverträge 2026 | oeffentlicher-dienst.info (Tabellen, Gehaltsrechner) | bestätigt inkl. Jahressonderzahlung TV-L |
 | VBL 2026 | VBL-Rechengrößen 2026 | bestätigt |
 | 2027 | Gesetzentwurf BT-Drs. 21/8235 (noch im Ausschuss), Kabinettsbeschluss BBG | weiterhin vorläufig; DT 2027 noch nicht veröffentlicht |
+
+## Lizenz
+
+[MIT](LICENSE) – freie Nutzung, Änderung und Weitergabe, solange der Lizenzhinweis erhalten bleibt. Die Software wird ohne Gewährleistung bereitgestellt; die Ergebnisse ersetzen keine Rechtsberatung.
