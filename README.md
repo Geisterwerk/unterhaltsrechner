@@ -153,7 +153,7 @@ Zeitraum, Kinderzuschlag und keine seitliche Verschiebung. Im Workflow laufen si
 bei Fehlern wird der Bericht als Artefakt angehängt. Lokal:
 
 ```bash
-docker run --rm --ipc=host -v "$PWD:/app" -v /app/node_modules -v /app/dist -w /app   mcr.microsoft.com/playwright:v1.65.0-noble sh -c "npm ci && npx playwright test"
+docker run --rm --ipc=host -v "$PWD:/app" -v /app/node_modules -v /app/dist -w /app   mcr.microsoft.com/playwright:v1.65.1-noble sh -c "npm ci && npx playwright test"
 ```
 
 Beim Update von `@playwright/test` die Version des Docker-Images angleichen.
