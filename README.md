@@ -116,6 +116,11 @@ inkompatiblen Änderungen am Eingabemodell `DATEI_FORMAT_VERSION` erhöhen und e
 `.github/dependabot.yml` prüft wöchentlich npm-Pakete (Minor/Patch gebündelt) und monatlich die GitHub Actions.
 Updates kommen als Pull Request; der Workflow testet und baut Pull Requests, veröffentlicht aber nur Pushes auf `main`.
 
+Minor- und Patch-Updates von Dependabot werden automatisch gemergt (`.github/workflows/dependabot-automerge.yml`),
+sobald die Pflicht-Checks `build` und `Browser-Tests` grün sind; danach startet der Workflow die Veröffentlichung.
+Major-Updates bleiben als PR offen und werden von Hand geprüft. Voraussetzungen im Repo: „Allow auto-merge“ und
+ein Branch-Schutz für `main` mit den beiden Pflicht-Checks (Admins dürfen weiterhin direkt pushen).
+
 `package-lock.json` neu erzeugen: unter **Debian** (nicht Alpine, sonst fehlen die glibc-Binärpakete für den
 GitHub-Runner) und mit **npm 11** (npm 10 bricht mit „Cannot read properties of null (reading 'edgesOut')“ ab):
 
@@ -153,7 +158,7 @@ Zeitraum, Kinderzuschlag und keine seitliche Verschiebung. Im Workflow laufen si
 bei Fehlern wird der Bericht als Artefakt angehängt. Lokal:
 
 ```bash
-docker run --rm --ipc=host -v "$PWD:/app" -v /app/node_modules -v /app/dist -w /app   mcr.microsoft.com/playwright:v1.65.1-noble sh -c "npm ci && npx playwright test"
+docker run --rm --ipc=host -v "$PWD:/app" -v /app/node_modules -v /app/dist -w /app   mcr.microsoft.com/playwright:v1.65.2-noble sh -c "npm ci && npx playwright test"
 ```
 
 Beim Update von `@playwright/test` die Version des Docker-Images angleichen.
